@@ -28,49 +28,46 @@ Contributors to this repository earn **$bContracts tokens** - representing owner
 | Documentation | 20-100 | Improve contract documentation |
 | Test Coverage | 50-200 | Add comprehensive tests |
 
-## 🏗️ Repository Structure
+## 🏗️ Repository Structure (BSV/sCrypt)
 
 ```
 bitcoin-contracts/
-├── contracts/
-│   ├── core/                    # Core infrastructure contracts
-│   │   ├── MasterCreator.sol    # Base contract all inherit from
-│   │   ├── TokenFactory.sol     # Creates new app tokens
-│   │   └── AtomicSwap.sol       # Token exchange mechanism
-│   ├── templates/                # Reusable contract templates
-│   │   ├── DeveloperContract.sol
-│   │   ├── CreatorContract.sol
-│   │   ├── DesignerContract.sol
-│   │   └── TesterContract.sol
-│   ├── tokens/                   # Token implementations
-│   │   ├── bCorp.sol            # Master corporation token
-│   │   ├── bOS.sol              # Operating system token
-│   │   ├── bContracts.sol       # This repository's token
-│   │   └── AppToken.sol         # Template for app tokens
-│   └── governance/               # DAO and treasury contracts
-│       ├── DAO.sol
-│       └── Treasury.sol
+├── src/
+│   ├── contracts/                # BSV/sCrypt smart contracts
+│   │   ├── TokenFactory.ts      # Creates new app tokens
+│   │   ├── AtomicSwap.ts        # Token exchange mechanism
+│   │   ├── DeveloperReward.ts   # Auto-rewards for contributors
+│   │   ├── Treasury.ts          # Treasury management
+│   │   └── AppToken.ts          # Template for app tokens
+│   ├── oracles/                  # External data providers
+│   │   └── GitHubOracle.ts      # Verifies PR merges
+│   └── utils/                    # Helper functions
+│       └── TokenUtils.ts        # Token manipulation helpers
 ├── scripts/                      # Deployment and integration
 ├── test/                         # Contract tests
+├── dist/                         # Compiled contracts
 └── docs/                         # Documentation
 ```
 
 ## 🎯 Purpose
 
-These smart contracts enable:
+These BSV smart contracts enable:
 
 1. **Automated Token Distribution** - Contributors get tokens instantly upon PR merge
 2. **Multi-Token Economy** - Each app has its own token ($bMusic, $bWriter, etc.)
-3. **Atomic Swaps** - Exchange between any tokens in the ecosystem
+3. **Atomic Swaps** - Trustless exchange between any tokens in the ecosystem
 4. **Revenue Sharing** - Automatic distribution of profits to token holders
 5. **Decentralized Governance** - Token holders control the ecosystem
+6. **Unlimited Scaling** - Leveraging BSV's unbounded block size
+7. **Minimal Transaction Costs** - BSV's ultra-low fees enable micro-transactions
 
 ## 💻 Quick Start
 
 ### Prerequisites
 - Node.js >= 18
 - Git
-- Ethereum wallet (for receiving tokens)
+- BSV wallet (for receiving tokens)
+- sCrypt CLI tools
 
 ### Installation
 ```bash
@@ -81,17 +78,20 @@ npm install
 
 ### Development
 ```bash
-# Compile contracts
+# Install dependencies
+npm install
+
+# Compile sCrypt contracts
 npm run compile
 
 # Run tests
 npm test
 
-# Deploy to testnet
-npm run deploy:testnet
+# Generate private key for deployment
+npm run genprivkey
 
-# Verify contracts
-npm run verify
+# Deploy to BSV testnet
+npm run deploy
 ```
 
 ## 📊 Token Economics
