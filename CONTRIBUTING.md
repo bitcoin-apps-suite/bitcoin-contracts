@@ -28,7 +28,7 @@ By submitting a pull request to this repository, you agree that:
 | Task | $bContracts Reward | Requirements |
 |------|-------------------|--------------|
 | Critical Bug Fix | 500-5000 | Security vulnerability fix |
-| Gas Optimization | 100-500 | >10% gas reduction |
+| Transaction Optimization | 100-500 | Reduce transaction size/complexity |
 | Security Audit | 1000-5000 | Professional audit report |
 | Test Coverage | 50-200 | >80% coverage for contract |
 
@@ -72,8 +72,8 @@ npm test
 # Run specific test
 npm test test/YourContract.test.js
 
-# Check gas usage
-npm run gas-report
+# Check transaction size
+npm run tx-report
 
 # Lint your code
 npm run lint
@@ -132,7 +132,7 @@ contract ContractName {
 ### Best Practices
 - ✅ Use latest Solidity version (^0.8.19)
 - ✅ Include comprehensive NatSpec comments
-- ✅ Gas-efficient code
+- ✅ Transaction-efficient code (BSV tx fees are minimal but optimize for size)
 - ✅ Follow checks-effects-interactions pattern
 - ✅ Use OpenZeppelin contracts where applicable
 - ✅ Include unit tests (>80% coverage)
@@ -152,7 +152,7 @@ contract ContractName {
    - What changes were made
    - Why changes were necessary
    - Testing performed
-   - Gas optimization metrics (if applicable)
+   - Transaction size optimization (if applicable)
    - Expected $bContracts reward tier
 
 3. **Review Process**:
@@ -172,8 +172,8 @@ contract ContractName {
 We especially need help with:
 
 1. **Security Auditing** - Review existing contracts
-2. **Gas Optimization** - Reduce transaction costs
-3. **Cross-chain Bridges** - Connect to other networks
+2. **Transaction Optimization** - Reduce transaction size and complexity
+3. **BSV-specific Features** - Leverage BSV's unlimited scaling
 4. **DeFi Integrations** - Yield strategies, staking
 5. **Testing** - Increase code coverage
 6. **Documentation** - Tutorials and guides

@@ -98,9 +98,10 @@ npm run verify
 
 ### $bContracts Token
 - **Purpose**: Governance and revenue share from all contracts
-- **Supply**: Unlimited (minted on contribution)
-- **Distribution**: Automated via GitHub Actions
+- **Total Supply**: 1,000,000,000 (1 billion) tokens
+- **Distribution**: Automated via GitHub Actions from treasury
 - **Revenue**: 5% of all token swaps go to $bContracts holders
+- **Scarcity**: Fixed supply ensures value appreciation
 
 ### Exchange Hierarchy
 ```
