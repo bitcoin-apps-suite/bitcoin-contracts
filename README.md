@@ -1,5 +1,11 @@
 # Bitcoin Contracts
 
+<a id="amendments"></a>
+> **Amendments**
+>
+> 1. Amendment 1, 8 Dec 2026: The Bitcoin Corporation Ltd pays no dividends, revenue share or profit share to token holders, and our app tokens carry no equity, dividend, revenue or ownership rights. Lines that said otherwise are struck through.
+> 2. Amendment 2, 8 Dec 2026: Nothing on this page is an offer of shares or an investment. Investment in bCorp is by private placement only.
+
 ## Smart Contract Infrastructure for the Bitcoin Corporation Multi-Token Ecosystem
 
 [![License: Open BSV](https://img.shields.io/badge/License-Open%20BSV-blue.svg)](LICENSE)
@@ -16,7 +22,7 @@ This repository contains smart contracts that form the economic backbone of the 
 
 ## 🪙 Earn $bContracts Tokens
 
-Contributors to this repository earn **$bContracts tokens** - representing ownership in the smart contract infrastructure that powers the entire Bitcoin Corporation ecosystem.
+Contributors to this repository earn **$bContracts tokens** ~~- representing ownership in the smart contract infrastructure that powers the entire Bitcoin Corporation ecosystem.~~ [[A1]](#amendments)
 
 ### Token Rewards
 | Contribution Type | $bContracts Reward | Description |
@@ -56,7 +62,7 @@ These BSV smart contracts enable:
 1. **Automated Token Distribution** - Contributors get tokens instantly upon PR merge
 2. **Multi-Token Economy** - Each app has its own token ($bMusic, $bWriter, etc.)
 3. **Atomic Swaps** - Trustless exchange between any tokens in the ecosystem
-4. **Revenue Sharing** - Automatic distribution of profits to token holders
+4. ~~**Revenue Sharing** - Automatic distribution of profits to token holders~~ [[A1]](#amendments)
 5. **Decentralized Governance** - Token holders control the ecosystem
 6. **Unlimited Scaling** - Leveraging BSV's unbounded block size
 7. **Minimal Transaction Costs** - BSV's ultra-low fees enable micro-transactions
@@ -97,11 +103,11 @@ npm run deploy
 ## 📊 Token Economics
 
 ### $bContracts Token
-- **Purpose**: Governance and revenue share from all contracts
+- **Purpose**: Governance ~~and revenue share from all contracts~~ [[A1]](#amendments)
 - **Total Supply**: 1,000,000,000 (1 billion) tokens
 - **Distribution**: Automated via GitHub Actions from treasury
-- **Revenue**: 5% of all token swaps go to $bContracts holders
-- **Scarcity**: Fixed supply ensures value appreciation
+- ~~**Revenue**: 5% of all token swaps go to $bContracts holders~~ [[A1]](#amendments)
+- ~~**Scarcity**: Fixed supply ensures value appreciation~~ [[A2]](#amendments)
 
 ### Exchange Hierarchy
 ```
@@ -146,7 +152,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for detailed guidelines.
 ### Phase 2: Integration (Q2 2025)
 - [ ] Deploy all app tokens
 - [ ] Atomic swap implementation
-- [ ] Revenue sharing contracts
+- [ ] ~~Revenue sharing contracts~~ [[A1]](#amendments)
 - [ ] DAO governance launch
 
 ### Phase 3: Ecosystem (Q3-Q4 2025)
@@ -193,11 +199,11 @@ By using these contracts, you acknowledge that:
 ## 🚀 Join the Revolution
 
 **Every line of code = $bContracts tokens**  
-**Every contribution = Ownership**  
-**Every developer = Shareholder**
+~~**Every contribution = Ownership**~~ [[A1]](#amendments)  
+~~**Every developer = Shareholder**~~ [[A1]](#amendments)
 
 This is not just open source.  
-This is **Open Source 2.0** - where developers are owners.
+This is **Open Source 2.0** ~~- where developers are owners.~~ [[A1]](#amendments)
 
 ---
 
