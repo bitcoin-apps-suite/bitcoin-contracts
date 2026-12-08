@@ -1,5 +1,10 @@
 # Contributing to Bitcoin Contracts
 
+<a id="amendments"></a>
+> **Amendments**
+>
+> 1. Amendment 1, 8 Dec 2026: The Bitcoin Corporation Ltd pays no dividends, revenue share or profit share to token holders, and our app tokens carry no equity, dividend, revenue or ownership rights. Lines that said otherwise are struck through.
+
 ## 🪙 Earn $bContracts Tokens for Your Contributions!
 
 Thank you for your interest in contributing to Bitcoin Contracts! This document outlines how you can contribute and earn $bContracts tokens for your work.
@@ -230,9 +235,9 @@ Ready to contribute? Here are good first issues:
 
 ## 📈 Your Impact
 
-Every contribution makes Bitcoin Contracts better and earns you ownership in the ecosystem. Your code doesn't just help the project - it makes you a stakeholder in the Bitcoin Corporation ecosystem.
+Every contribution makes Bitcoin Contracts better ~~and earns you ownership in the ecosystem. Your code doesn't just help the project - it makes you a stakeholder in the Bitcoin Corporation ecosystem.~~ [[A1]](#amendments)
 
-**Welcome to Open Source 2.0 - where contributors are owners!**
+~~**Welcome to Open Source 2.0 - where contributors are owners!**~~ [[A1]](#amendments)
 
 ---
 
